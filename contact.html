@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontaktujte Nás - My Little Pony World">
+    <meta name="author" content="[Tvoje meno]">
+    <title>Kontakt - My Little Pony</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-navigation">
+        <div class="nav-logo">
+            <img src="logo.svg" alt="MLP Logo" class="pony-logo">
+            <span class="site-name">My Little Pony</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="ponies.html">Poníky</a></li>
+            <li><a href="locations.html">Lokality</a></li>
+            <li><a href="magic.html">Mágia</a></li>
+            <li><a href="ulohy.html">Úlohy</a></li>
+            <li><a href="contact.html" class="active">Kontakt</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="page-hero">
+        <div class="container">
+            <h1>💌 Kontaktujte Nás 💌</h1>
+            <p>Pošlite nám správu z Equestrie</p>
+        </div>
+    </div>
+
+
+    <main class="contact-main">
+        <div class="container">
+
+
+            <div class="contact-layout">
+                
+
+                <aside class="contact-info-side">
+                    <div class="contact-info-card">
+                        <h2>✨ Spojte sa s nami</h2>
+                        <p>Máte otázky o Equestrii? Chcete sa podeliť o svoj príbeh o priateľstve? Alebo len chcete pozdraviť? Napíšte nám správu a my vám odpovieme čo najskôr!</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">📧</div>
+                                <div class="method-info">
+                                    <h4>Email</h4>
+                                    <p>prietelstvo@equestria.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="method-icon">🏰</div>
+                                <div class="method-info">
+                                    <h4>Adresa</h4>
+                                    <p>Twilight's Castle<br>Ponyville, Equestria</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="method-icon">⏰</div>
+                                <div class="method-info">
+                                    <h4>Otváracie Hodiny</h4>
+                                    <p>Každý deň<br>Od svitania po západ slnka</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <h4>🌈 Sledujte nás:</h4>
+                            <div class="social-buttons">
+                                <a href="#" class="social-btn">📘 Facebook</a>
+                                <a href="#" class="social-btn">🐦 Twitter</a>
+                                <a href="#" class="social-btn">📷 Instagram</a>
+                                <a href="#" class="social-btn">🎬 YouTube</a>
+                            </div>
+                        </div>
+
+                        <div class="fun-fact">
+                            <h4>💡 Vedeli ste?</h4>
+                            <p>Twilight Sparkle odpovie na každú správu osobne! Píšte nám kedykoľvek potrebujete pomoc s mágiou priateľstva.</p>
+                        </div>
+                    </div>
+                </aside>
+
+
+                <div class="contact-form-side">
+                    <div class="form-container">
+                        <div class="form-header">
+                            <h2>📝 Napíšte nám správu</h2>
+                            <p>Vyplňte formulár nižšie a pošlite nám svoju správu</p>
+                        </div>
+
+                        <form action="process.php" method="POST" class="contact-form">
+
+                            <div class="form-section">
+                                <h3 class="section-title">🦄 Osobné Informácie</h3>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="name">Celé Meno <span class="required">*</span></label>
+                                        <input type="text" id="name" name="name" placeholder="Napríklad: Twilight Sparkle" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-row form-row-two">
+                                    <div class="form-group">
+                                        <label for="email">Email Adresa <span class="required">*</span></label>
+                                        <input type="email" id="email" name="email" placeholder="vasa@emailova-adresa.com" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phone">Telefónne Číslo</label>
+                                        <input type="tel" id="phone" name="phone" placeholder="+421 900 000 000">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="form-section">
+                                <h3 class="section-title">💬 Vaša Správa</h3>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="subject">Predmet <span class="required">*</span></label>
+                                        <input type="text" id="subject" name="subject" placeholder="O čom je vaša správa?" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="category">Kategória <span class="required">*</span></label>
+                                        <select id="category" name="category" required>
+                                            <option value="">-- Vyberte kategóriu --</option>
+                                            <option value="question">❓ Otázka</option>
+                                            <option value="feedback">💭 Spätná väzba</option>
+                                            <option value="suggestion">💡 Návrh</option>
+                                            <option value="friendship">💖 Priateľstvo</option>
+                                            <option value="magic">✨ Pomoc s mágiou</option>
+                                            <option value="other">🌟 Iné</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="message">Správa <span class="required">*</span></label>
+                                        <textarea id="message" name="message" rows="8" placeholder="Napíšte sem svoju správu..." required></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3 class="section-title">⚙️ Nastavenia</h3>
+                                
+                                <div class="form-group-checkbox">
+                                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                                    <label for="newsletter">
+                                        <strong>Prihlásiť sa na newsletter</strong>
+                                        <span class="checkbox-desc">Dostávajte novinky z Equestrie priamo do emailu</span>
+                                    </label>
+                                </div>
+
+                                <div class="form-group-checkbox">
+                                    <input type="checkbox" id="favorite_pony" name="favorite_pony" value="yes">
+                                    <label for="favorite_pony">
+                                        <strong>Zaujímajú ma informácie o mojom obľúbenom poníkovi</strong>
+                                        <span class="checkbox-desc">Budeme vás informovať o novinkách ohľadom vášho favorita</span>
+                                    </label>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="pony_choice">Váš Obľúbený Poník</label>
+                                        <select id="pony_choice" name="pony_choice">
+                                            <option value="">-- Vyberte poníka --</option>
+                                            <option value="twilight">⭐ Twilight Sparkle</option>
+                                            <option value="rainbow">🌈 Rainbow Dash</option>
+                                            <option value="pinkie">🎉 Pinkie Pie</option>
+                                            <option value="rarity">💎 Rarity</option>
+                                            <option value="applejack">🍎 Applejack</option>
+                                            <option value="fluttershy">🌸 Fluttershy</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group-checkbox required-checkbox">
+                                    <input type="checkbox" id="agree" name="agree" value="yes" required>
+                                    <label for="agree">
+                                        <strong>Súhlasím s kontaktovaním <span class="required">*</span></strong>
+                                        <span class="checkbox-desc">Súhlasím s tým, že ma My Little Pony World môže kontaktovať ohľadom mojej správy</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn-submit">
+                                    <span class="btn-icon">✉️</span>
+                                    Odoslať Správu
+                                </button>
+                                <button type="reset" class="btn-reset">
+                                    <span class="btn-icon">🔄</span>
+                                    Vymazať Formulár
+                                </button>
+                            </div>
+
+                            <p class="form-note">
+                                <span class="required">*</span> Povinné polia
+                            </p>
+
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>My Little Pony World</h4>
+                    <p>Preskúmajte magický svet Equestrie a objavte silu priateľstva!</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Rýchle Odkazy</h4>
+                    <ul>
+                        <li><a href="index.html">Domov</a></li>
+                        <li><a href="ponies.html">Spoznaj Poníky</a></li>
+                        <li><a href="locations.html">Preskúmaj Lokality</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Kontakt</h4>
+                    <p>📧 prietelstvo@equestria.com</p>
+                    <p>🏰 Ponyville, Equestria</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 My Little Pony World | Vytvorené s 💖 od Nikolaienko Anna</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

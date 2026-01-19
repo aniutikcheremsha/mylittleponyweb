@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Anna Nikolaienko: Osobná karta</title>
+	<style>
+		body {
+			font-family: Arial, Helvetica, sans-serif;
+			background: #ff8fb5;
+			color: #69414d;
+			margin: 20px;
+		}
+		.card {
+			width: 1200px;
+			max-width: 100%;
+			margin: 0 auto;
+			background: #fff;
+			border: 1px solid #ddd;
+			box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+		}
+		.card table {
+			border-collapse: collapse;
+			width: 100%;
+		}
+		.left {
+			width: 300px;
+			vertical-align: top;
+			padding: 20px;
+			border-right: 1px solid #eee;
+		}
+		.right {
+			vertical-align: top;
+			padding: 20px;
+		}
+		.photo {
+			width: 100%;
+			height: auto;
+			border: 1px solid #ccc;
+			display: block;
+		}
+		.section-title {
+			font-weight: 800;
+			letter-spacing: 0.02em;
+			margin: 8px 0 12px;
+			color: #111;
+		}
+		.info-table {
+			width: 100%;
+			border-collapse: collapse;
+			margin-top: 12px;
+		}
+		.info-table td {
+			padding: 6px 4px;
+			vertical-align: top;
+		}
+		.info-table td.label {
+			color: #666;
+			width: 40%;
+			font-weight: 600;
+			font-size: 1em;
+		}
+		.info-table td.value {
+			color: #111;
+		}
+		.about p {
+			margin: 0 0 12px;
+			line-height: 1.5;
+		}
+
+
+		@media (max-width:479.75px) {
+			.left { display:block; width:100%; border-right: none; border-bottom:1px solid #eee; }
+			.right { display:block; width:100%; }
+			.card { margin: 10px; }
+		}
+
+
+.back:hover {
+  background-color: #330f1b;
+  color: white;
+}
+
+
+	</style>
+</head>
+<body>
+	<main class="card" aria-label="Osobná karta zamestnanca">
+		<table>
+			<tr>
+				<td class="left">
+					<h2 class="section-title">PROFESIONÁLNE ÚDAJE</h2>
+					<img src="photo.png" alt="Fotografia zamestnanca" class="photo">
+					<table class="info-table" aria-label="Základné údaje">
+						<tr>
+							<td class="label">Meno</td>
+							<td class="value">Anna</td>
+						</tr>
+						<tr>
+							<td class="label">Vek</td>
+							<td class="value">17 rokov</td>
+						</tr>
+						<tr>
+							<td class="label">Mesto</td>
+							<td class="value">Kosice, Slovakia</td>
+						</tr>
+						<tr>
+							<td class="label">Skúsenosti</td>
+							<td class="value">-</td>
+						</tr>
+						<tr>
+							<td class="label">Vzdelavanie</td>
+							<td class="value">Stredoskolske</td>
+						</tr>
+					</table>
+				</td>
+				<td class="right">
+					<h2 class="section-title">O MNE</h2>
+					<table class="info-table" aria-label="Detailné údaje">
+						<tr>
+							<td class="label">Meno</td>
+							<td class="value">Anna</td>
+							<td class="label">Vek</td>
+							<td class="value">17 rokov</td>
+						</tr>
+						<tr>
+							<td class="label">Lokalita</td>
+							<td class="value">Kosice, Slovakia</td>
+							<td class="label">Skúsenosti</td>
+							<td class="value">-</td>
+						</tr>
+						<tr>
+							<td class="label">Titul</td>
+							<td class="value">Student</td>
+							<td class="label">Úroveň</td>
+							<td class="value">Prvy rocnik</td>
+						</tr>
+						<tr>
+							<td class="label">Mesto Narodenia</td>
+							<td class="value">Charkov, Ukrajina</td>
+							<td class="label">Dobrovoľníctvo</td>
+							<td class="value">-</td>
+						</tr>
+						<tr>
+							<td class="label">Hard skills</td>
+							<td class="value">Angličtina na úrovni B2</td>
+							<td class="label">Soft skills</td>
+							<td class="value">Zodpovednosť, komunikačné zručnosti</td>
+						</tr>
+						<tr>
+							<td class="label">Telefón</td>
+							<td class="value">+421 952 477 ***</td>
+							<td class="label"></td>
+							<td class="value"></td>
+							
+						</tr>
+						<tr>
+							<td class="label">E-mail</td>
+							<td class="value"><a href="mailto:anna@student.sk" style="color:#6b273e">anna@student.sk</a></td>
+							<td class="label">Web</td>
+							<td class="value"><a href="https://68f69f67b6df8017e8f90cc9--nikolaienkoanna.netlify.app/" style="color:#6b273e">nikolaienkoanna.netlify.app</a></td>
+						</tr>
+					</table>
+
+					<h3 class="section-title" style="margin-top:18px;">I'm student</h3>
+                    <section class="about">
+                    <p>
+                            Som študentkou prvého ročníka na Leteckej fakulte Technickej univerzity v Košiciach..
+						</p>
+						
+					</section>
+				</td>
+			</tr>
+</body>
+</html>
